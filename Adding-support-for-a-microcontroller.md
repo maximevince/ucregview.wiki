@@ -15,3 +15,9 @@ You can copy another rules.mk file, and start from there.
 1. linker script, that will put all output section into the "REGISTERS" section (.registers)
 2. H-file: with all the hardware register definitions (easiest is when they are structs)
 3. C-file: An allocation of each of those structs, at the right memory address (Linker script can put a certain section at a certain address, and a GCC attribute can easily put a specific struct in a specific section).
+
+
+# Where to find the right source / header files?
+Different sources are available:
+* Keil PACKs are interesting. They are basically .zip files and contain the headers and linker script you need: https://www.keil.com/dd2/pack/#/eula-container
+* The manufacturer (ST, NXP, ...) should also provide board support packages (BSPs) with these files inside. Try their support pages.
